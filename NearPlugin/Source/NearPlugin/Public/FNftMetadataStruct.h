@@ -1,10 +1,10 @@
 #pragma once
 
 #include "CoreMinimal.h"
-#include "FNFTMetadataStruct.generated.h"
+#include "FNftMetadataStruct.generated.h"
 
 USTRUCT(BlueprintType)
-struct FNFTMetadataStruct
+struct FNftMetadataStruct
 {
 	GENERATED_BODY()
 
@@ -24,10 +24,10 @@ struct FNFTMetadataStruct
     FString Media;
     
     UPROPERTY(EditAnywhere, BlueprintReadWrite)
-    int32 Copies;
-    
-    UPROPERTY(EditAnywhere, BlueprintReadWrite)
     FString MediaHash;
+
+    UPROPERTY(EditAnywhere, BlueprintReadWrite)
+    int32 Copies;
     
     UPROPERTY(EditAnywhere, BlueprintReadWrite)
     int32 IssuedAt;

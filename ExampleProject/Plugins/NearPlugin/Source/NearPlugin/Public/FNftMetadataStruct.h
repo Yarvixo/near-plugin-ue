@@ -1,10 +1,10 @@
 #pragma once
 
 #include "CoreMinimal.h"
-#include "FNFTMetadataStruct.generated.h"
+#include "FNftMetadataStruct.generated.h"
 
 USTRUCT(BlueprintType)
-struct FNFTMetadataStruct
+struct FNftMetadataStruct
 {
 	GENERATED_BODY()
 

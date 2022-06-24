@@ -1,22 +1,22 @@
-﻿#pragma once
+#pragma once
 
 #include "CoreMinimal.h"
-#include "FGetAccountNFTRequestStruct.generated.h"
+#include "FFtBalanceStruct.generated.h"
 
 USTRUCT(BlueprintType)
-struct FGetAccountNFTRequestStruct
+struct FFtBalanceStruct
 {
 	GENERATED_BODY()
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite)
-	FString ContractId;
+	FString TokenName;
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite)
-	FString AccountId;
+	FString Symbol;
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite)
-	FString FromIndex;
-	
+	FString Icon;
+
 	UPROPERTY(EditAnywhere, BlueprintReadWrite)
-	FString Limit;
+	FString Balance;
 };

@@ -1,22 +1,22 @@
-#pragma once
+﻿#pragma once
 
 #include "CoreMinimal.h"
-#include "FFTBalanceStruct.generated.h"
+#include "FGetAccountNftRequestStruct.generated.h"
 
 USTRUCT(BlueprintType)
-struct FFTBalanceStruct
+struct FGetAccountNftRequestStruct
 {
 	GENERATED_BODY()
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite)
-	FString TokenName;
+	FString ContractId;
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite)
-	FString Symbol;
+	FString AccountId;
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite)
-	FString Icon;
-
+	FString FromIndex;
+	
 	UPROPERTY(EditAnywhere, BlueprintReadWrite)
-	FString Balance;
+	FString Limit;
 };

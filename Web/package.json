@@ -39,14 +39,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://gitlab.com/hard-stone/near-node-js.git"
+    "url": "git+https://github.com/Yarvixo/near-plugin-ue.git"
   },
   "author": "Olesya Mileshko",
-  "license": "ISC",
+  "license": "MIT",
   "bugs": {
-    "url": "https://gitlab.com/hard-stone/near-node-js/issues"
+    "url": "https://github.com/Yarvixo/near-plugin-ue/issues"
   },
-  "homepage": "https://gitlab.com/hard-stone/near-node-js#readme",
+  "homepage": "https://github.com/Yarvixo/near-plugin-ue#readme",
   "devDependencies": {
     "@types/cors": "^2.8.12",
     "@types/express": "^4.17.13",

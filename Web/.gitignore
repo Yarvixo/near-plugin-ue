@@ -27,3 +27,6 @@ dist
 #custom
 .idea
 target
+
+# Visual Studio cache
+.vs

@@ -2,6 +2,8 @@
 
 Near plugin contains basic functionality for interacting with the Near blockchain from Unreal Engine 5.
 
+The plugin never talks to the chain directly. It calls a small Node.js integration server over HTTP, and that server builds and sends transactions with `near-api-js`. The server's own account key stays on the server. A player signs in through the NEAR wallet: the server generates a fresh key pair, the wallet registers its public half as a function-call access key for one contract, and the game keeps the secret half for that session only. That key can call the contract's methods; it cannot transfer funds or manage the account. Keeping the chain behind a server you control is the design choice that matters: it is the one place to rate-limit, log and validate what a game may do on-chain.
+
 ## Features
 
 - Sign in with Near 
@@ -23,7 +25,7 @@ Near plugin contains basic functionality for interacting with the Near blockchai
 
 - [NEAR Account](https://docs.near.org/docs/develop/basics/create-account) 
 - [Node.js](https://nodejs.org/en/download/)
-- [Unreal Engine 5](https://www.epicgames.com/unrealtournament/en-US/download)
+- [Unreal Engine 5](https://www.unrealengine.com/download)
 
 ## How it works
 The project contains two parts:
@@ -37,7 +39,7 @@ To get started, you need to start the integration server and connect the UE Near
 1. Clone repository
 
 ```bash
-git clone git@gitlab.com:red-pirates/near-plugin.git
+git clone https://github.com/Yarvixo/near-plugin-ue.git
 ```
 
 2. Place the NearPlugin directory in your project's Plugins directory.
@@ -74,3 +76,19 @@ NEAR_NO_LOGS=true
 ```bash
 npm test
 ```
+
+## Status
+
+Written in 2022 for Unreal Engine 5 and the `near-api-js` release of that time, and not actively maintained since.
+It is published as a working reference: expect to update the server's dependencies and rebuild the plugin for a current engine version.
+The `Documentations` folder holds the original SDK guide as a PDF.
+
+## Credits
+
+Written by Olesya Mileshko with the team, 2022.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
+
+Built by [Yarvixo](https://yarvixo.com). Background: [Web3 in games: what belongs on-chain](https://yarvixo.com/insights/web3-in-games-what-belongs-on-chain).

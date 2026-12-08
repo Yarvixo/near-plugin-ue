@@ -399,7 +399,7 @@ void UHttpNearBackManager::OnLoginReceivedResponse(FHttpRequestPtr Request, FHtt
 		FJsonObjectConverter::JsonObjectStringToUStruct<FLoginUrlStruct>(Data, &DataStruct);
 		UE_LOG(LogClass, Log, TEXT("LoginUrl:  %s "), *DataStruct.LoginUrl);
 		UserSecretKey = *DataStruct.SecretKey;
-		UE_LOG(LogClass, Log, TEXT("SecretKey: \"%s\"."), *UserSecretKey);
+		// The session secret key is never written to the log.
 
 		FPlatformProcess::LaunchURL(*DataStruct.LoginUrl, nullptr, nullptr);
 
